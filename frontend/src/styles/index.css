@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f8fafc;
+  color: #101114;
+}
+
+.dark body {
+  background: #09090b;
+  color: #fafafa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.masonry-grid {
+  display: flex;
+  gap: 18px;
+  width: auto;
+}
+
+.masonry-column {
+  background-clip: padding-box;
+}
+
+.masonry-column > article {
+  margin-bottom: 18px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+}
+
+.dark .glass {
+  background: rgba(12, 12, 14, 0.72);
+}

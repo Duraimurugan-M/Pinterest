@@ -1,0 +1,106 @@
+
+> pinterest-project-backend@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (11) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+DNS resolvers set for MongoDB lookup: 8.8.8.8, 8.8.4.4, 1.1.1.1
+MongoDB connected: ac-gqepvez-shard-00-01.9p6uyhg.mongodb.net
+API running on http://localhost:5000
+[0mGET /api/health [32m200[0m 7.567 ms - 55[0m
+[0mPOST /api/posts [33m401[0m 3.233 ms - 1412[0m
+[0mPOST /api/auth/register [32m201[0m 702.475 ms - 270[0m
+[0mPOST /api/auth/register [32m201[0m 587.606 ms - 270[0m
+[0mPOST /api/posts [32m201[0m 187.183 ms - 535[0m
+[0mGET /api/auth/me [36m304[0m 40.907 ms - -[0m
+[0mPOST /api/posts [32m201[0m 168.643 ms - 494[0m
+[0mGET /api/posts/6a1826e10cf4698eb8cd93d8 [32m200[0m 80.501 ms - 494[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (11) from .env // tip: ⌘ suppress logs { quiet: true }
+DNS resolvers set for MongoDB lookup: 8.8.8.8, 8.8.4.4, 1.1.1.1
+MongoDB connected: ac-gqepvez-shard-00-02.9p6uyhg.mongodb.net
+API running on http://localhost:5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (11) from .env // tip: ⌘ override existing { override: true }
+DNS resolvers set for MongoDB lookup: 8.8.8.8, 8.8.4.4, 1.1.1.1
+MongoDB connected: ac-gqepvez-shard-00-00.9p6uyhg.mongodb.net
+API running on http://localhost:5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (11) from .env // tip: ⌘ suppress logs { quiet: true }
+DNS resolvers set for MongoDB lookup: 8.8.8.8, 8.8.4.4, 1.1.1.1
+MongoDB connected: ac-gqepvez-shard-00-01.9p6uyhg.mongodb.net
+API running on http://localhost:5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (11) from .env // tip: ⌘ override existing { override: true }
+DNS resolvers set for MongoDB lookup: 8.8.8.8, 8.8.4.4, 1.1.1.1
+MongoDB connected: ac-gqepvez-shard-00-01.9p6uyhg.mongodb.net
+API running on http://localhost:5000
+[0mHEAD /api/health [32m200[0m 3.953 ms - 56[0m
+[0mGET /api/posts?page=1&limit=3&category=All [32m200[0m 132.831 ms - 1069[0m
+[0mGET /api/posts/search?q=final&page=1&limit=3 [32m200[0m 258.936 ms - 87[0m
+[0mGET /api/auth/me [32m200[0m 474.616 ms - 249[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag= [32m200[0m 288.036 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[0mGET /api/auth/me [36m304[0m 271.743 ms - -[0m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (11) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+DNS resolvers set for MongoDB lookup: 8.8.8.8, 8.8.4.4, 1.1.1.1
+MongoDB connected: ac-gqepvez-shard-00-01.9p6uyhg.mongodb.net
+API running on http://localhost:5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (11) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+DNS resolvers set for MongoDB lookup: 8.8.8.8, 8.8.4.4, 1.1.1.1
+MongoDB connected: ac-gqepvez-shard-00-02.9p6uyhg.mongodb.net
+API running on http://localhost:5000
+[0mGET /api/auth/me [32m200[0m 949.143 ms - 249[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag= [36m304[0m 1466.657 ms - -[0m
+[0mGET /api/posts/6a1826750cf4698eb8cd93d7 [32m200[0m 108.265 ms - 535[0m
+[0mGET /api/posts?page=1&limit=6&category=Tech&exclude=6a1826750cf4698eb8cd93d7 [32m200[0m 145.299 ms - 87[0m
+[0mGET /api/posts/6a1826e10cf4698eb8cd93d8 [32m200[0m 85.694 ms - 494[0m
+[0mGET /api/posts?page=1&limit=6&category=Design&exclude=6a1826e10cf4698eb8cd93d8 [32m200[0m 53.573 ms - 87[0m
+[0mPATCH /api/posts/6a1826e10cf4698eb8cd93d8/like [32m200[0m 143.311 ms - 44[0m
+[0mGET /api/posts/6a1826e10cf4698eb8cd93d8 [32m200[0m 62.396 ms - 520[0m
+[0mPATCH /api/posts/6a1826e10cf4698eb8cd93d8/save [32m200[0m 96.954 ms - 314[0m
+[0mGET /api/users/me/library [32m200[0m 211.215 ms - -[0m
+[0mGET /api/posts/6a1826e10cf4698eb8cd93d8 [36m304[0m 163.920 ms - -[0m
+[0mGET /api/auth/me [32m200[0m 316.807 ms - 301[0m
+[0mGET /api/posts/6a1826e10cf4698eb8cd93d8 [36m304[0m 145.909 ms - -[0m
+[0mGET /api/posts?page=1&limit=6&category=Design&exclude=6a1826e10cf4698eb8cd93d8 [36m304[0m 56.063 ms - -[0m
+[0mPATCH /api/posts/6a1826e10cf4698eb8cd93d8/save [32m200[0m 161.435 ms - 289[0m
+[0mPATCH /api/posts/6a1826e10cf4698eb8cd93d8/like [32m200[0m 115.046 ms - 45[0m
+[0mGET /api/posts/6a1826e10cf4698eb8cd93d8 [32m200[0m 72.577 ms - 494[0m
+[0mGET /api/users/me/library [32m200[0m 245.604 ms - 564[0m
+[0mGET /api/posts/6a1826e10cf4698eb8cd93d8 [36m304[0m 163.723 ms - -[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag= [32m200[0m 91.028 ms - -[0m
+[0mPOST /api/posts [32m201[0m 223.692 ms - 504[0m
+[0mGET /api/posts/6a182b86667856e167e0ed5b [32m200[0m 101.946 ms - 504[0m
+[0mGET /api/posts?page=1&limit=6&category=Tech&exclude=6a182b86667856e167e0ed5b [32m200[0m 283.526 ms - 598[0m
+[0mPATCH /api/posts/6a182b86667856e167e0ed5b/like [32m200[0m 103.370 ms - 44[0m
+[0mGET /api/posts/6a182b86667856e167e0ed5b [32m200[0m 61.844 ms - 530[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag= [32m200[0m 67.794 ms - -[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag=wi [32m200[0m 37.899 ms - 88[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag=win [32m200[0m 33.772 ms - 88[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag=%40 [32m200[0m 34.742 ms - 88[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag=%23 [32m200[0m 37.712 ms - 88[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag=%23windows [32m200[0m 37.179 ms - 88[0m
+[0mGET /api/posts?page=1&limit=18&category=All&tag=tec [32m200[0m 36.431 ms - 88[0m

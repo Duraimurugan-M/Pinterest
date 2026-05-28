@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pinterest-project-api
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22
